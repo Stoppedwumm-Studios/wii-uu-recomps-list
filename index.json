@@ -65,6 +65,70 @@
         }
       ],
       "romSha256": "59875835b9a5128bb0054315a7f929e2071c2001e528d70bf543e1d6680e6eff"
+    },
+    {
+      "id": "lighthouse",
+      "name": "Lighthouse",
+      "system": "n64",
+      "version": "1.2.2",
+      "setup": "lighthouse",
+      "romFile": "baserom.z64",
+      "roms": [
+        {
+          "region": "USA 1.0",
+          "sha1": "1fe1632098865f639e22c11b9a81ee8f29c75d7a"
+        },
+        {
+          "region": "USA 1.1",
+          "sha1": "ded6ee166e740ad1bc810fd678a84b48e245ab80"
+        },
+        {
+          "region": "Japan",
+          "sha1": "90726d7e7cd5bf6cdfd38f45c9acbf4d45bd9fd8"
+        },
+        {
+          "region": "Europe (PAL)",
+          "sha1": "bb359a75941df74bf7290212c89fbc6e2c5601fe"
+        }
+      ],
+      "builds": {
+        "windows-x64": {
+          "url": "https://github.com/HarbourMasters/Lighthouse/releases/download/1.2.2/Lighthouse-Montauk-Charlie-Win64.zip",
+          "sha256": "27c0066b0aa0a75de95974ca21bc86e2eadc3215ffa6a8e8b67e2c572107ae07",
+          "executable": "Lighthouse.exe",
+          "format": "zip"
+        },
+        "linux-x64": {
+          "url": "https://github.com/HarbourMasters/Lighthouse/releases/download/1.2.2/lighthouse.appimage",
+          "sha256": "f5edff0f690e476eedff7c05ad9fefeb4de173466af6de61c2729d9276aa73b6",
+          "executable": "lighthouse.appimage",
+          "format": "appimage"
+        },
+        "macos-x64": {
+          "url": "https://github.com/HarbourMasters/Lighthouse/releases/download/1.2.2/Lighthouse-Montauk-Charlie-Mac.zip",
+          "sha256": "4b8114eb25ed35a9a810babf5e7ad727125784e207e980f66362c5d9d37f4b00",
+          "executable": "Lighthouse",
+          "format": "mac-dmg-zip"
+        },
+        "macos-arm64": {
+          "url": "https://github.com/HarbourMasters/Lighthouse/releases/download/1.2.2/Lighthouse-Montauk-Charlie-Mac.zip",
+          "sha256": "4b8114eb25ed35a9a810babf5e7ad727125784e207e980f66362c5d9d37f4b00",
+          "executable": "Lighthouse",
+          "format": "mac-dmg-zip"
+        }
+      },
+      "mods": [
+        {
+          "id": "gamebanana-730601",
+          "gamebananaId": "730601",
+          "page": "https://gamebanana.com/mods/730601",
+          "extensions": [
+            "o2r",
+            "otr"
+          ],
+          "optional": true
+        }
+      ]
     }
   ]
 }
