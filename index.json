@@ -50,13 +50,17 @@
           ]
         },
         {
-          "id": "free-mouse-camera-1.2.8",
+          "id": "free-mouse-camera-1.2.8-native-fix",
           "url": "https://ccdn.thunderstore.io/live/repository/packages/amrgames00-Free_Mouse_Camera-1.2.8.zip",
           "platforms": [
             "windows-x64"
           ],
           "extensions": [
-            "nrm"
+            "nrm",
+            "dll"
+          ],
+          "requiredFiles": [
+            "bk_mouse_input.dll"
           ]
         }
       ],
