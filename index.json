@@ -88,7 +88,8 @@
         },
         {
           "region": "Europe (PAL)",
-          "sha1": "bb359a75941df74bf7290212c89fbc6e2c5601fe"
+          "sha1": "bb359a75941df74bf7290212c89fbc6e2c5601fe",
+          "sha256": "d4e7534d8bcdc329386bf28dcb86e35136e793622f3e6913342500d17e89a931"
         }
       ],
       "builds": {
